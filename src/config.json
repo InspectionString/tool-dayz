@@ -1,0 +1,13 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "ESNext",
+    "strict": true,
+    "outDir": "build"
+  },
+  "include": [
+    "src/**/*"
+  ],
+  "rev": "2cm2-18eb"
+}
+# g4gb55
