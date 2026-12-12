@@ -1,0 +1,16 @@
+{
+  "build": "9x9e-fb4e83",
+  "stack": [
+    "typescript",
+    "go",
+    "bash"
+  ],
+  "flags": {
+    "core": true,
+    "utils": true,
+    "misc": false
+  },
+  "revision": 304,
+  "rev": "br8n-e643"
+}
+# u7twz9
